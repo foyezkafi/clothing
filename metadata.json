@@ -1,0 +1,6 @@
+{
+  "name": "ZEN",
+  "description": "ZEN - Premium lifestyle brand offering ethnic, streetwear, and casual apparel with a sleek black & white aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
