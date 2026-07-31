@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+## 👨‍💻 Developer Information
 
-This contains everything you need to run your app locally.
+**Developed by:**  
+🎯 doctypesolution  
 
-View your app in AI Studio: https://ai.studio/apps/86a437e5-0dd8-4326-9baa-be06b41cffcb
+**Developer Name:**  
+👤 Foyez Kafi  
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## ⚡ Features
+- Clean and modern UI design  
+- Fully responsive layout (Mobile + Desktop)  
+- Fast performance optimized code  
+- Reusable components structure  
+- Easy to customize and scale  
+
+---
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+
+## 📞 Contact
+If you want to work together or hire me:  
+📩 Contact via Upwork / Freelance platforms

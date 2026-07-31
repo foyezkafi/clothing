@@ -74,7 +74,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               title="Shopping Cart"
               aria-label="Cart"
             >
-              <ShoppingBag size={20} className="sm:w-[22px] sm:h-[22px]" strokeWidth={1.8} />
+              <ShoppingBag size={20} className="sm:w-5.5 sm:h-5.5" strokeWidth={1.8} />
               {cartCount > 0 && (
                 <span className="absolute -top-1 -right-1.5 bg-black text-white font-bold text-[9px] sm:text-[10px] w-4 h-4 rounded-full flex items-center justify-center border border-white">
                   {cartCount}
@@ -89,7 +89,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               title="Account"
               aria-label="Account"
             >
-              <User size={20} className="sm:w-[22px] sm:h-[22px]" strokeWidth={1.8} />
+              <User size={20} className="sm:w-5.5 sm:h-5.5" strokeWidth={1.8} />
             </button>
 
             {/* 3. Search Toggle Icon */}
@@ -99,7 +99,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               title="Search"
               aria-label="Search"
             >
-              <Search size={20} className="sm:w-[22px] sm:h-[22px]" strokeWidth={1.8} />
+              <Search size={20} className="sm:w-5.5 sm:h-5.5" strokeWidth={1.8} />
             </button>
 
             {/* 4. Menu Icon + "MENU" Label */}
@@ -108,7 +108,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="flex items-center gap-1 p-1.5 text-black hover:opacity-75 transition-opacity font-bold text-xs uppercase tracking-wider"
               aria-label="Toggle Menu"
             >
-              {isMobileMenuOpen ? <X size={20} className="sm:w-[22px] sm:h-[22px]" strokeWidth={1.8} /> : <Menu size={20} className="sm:w-[22px] sm:h-[22px]" strokeWidth={1.8} />}
+              {isMobileMenuOpen ? <X size={20} className="sm:w-5.5 sm:h-5.5" strokeWidth={1.8} /> : <Menu size={20} className="sm:w-5.5 sm:h-5.5" strokeWidth={1.8} />}
               <span className="font-extrabold tracking-widest text-[11px] sm:text-xs hidden xs:inline">MENU</span>
             </button>
           </div>

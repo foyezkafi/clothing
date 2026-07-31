@@ -45,11 +45,11 @@ export const AllProducts: React.FC<AllProductsProps> = ({
         
         {/* Section Header */}
         <div className="flex items-center justify-center my-6 sm:my-8 gap-3 sm:gap-6">
-          <div className="h-[2px] w-10 sm:w-16 bg-black" />
+          <div className="h-0.5 w-10 sm:w-16 bg-black" />
           <h2 className="text-lg sm:text-2xl font-black text-black tracking-widest uppercase text-center">
             EXPLORE ALL PRODUCTS
           </h2>
-          <div className="h-[2px] w-10 sm:w-16 bg-black" />
+          <div className="h-0.5 w-10 sm:w-16 bg-black" />
         </div>
 
         {/* Category Filter Pills */}

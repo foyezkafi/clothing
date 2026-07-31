@@ -28,11 +28,11 @@ export const TrendingProducts: React.FC<TrendingProductsProps> = ({
         
         {/* Section Header */}
         <div className="flex items-center justify-center my-6 sm:my-8 gap-3 sm:gap-6">
-          <div className="h-[2px] w-10 sm:w-16 bg-black" />
+          <div className="h-0.5 w-10 sm:w-16 bg-black" />
           <h2 className="text-lg sm:text-2xl font-black text-black tracking-widest uppercase text-center">
             TRENDING PRODUCTS
           </h2>
-          <div className="h-[2px] w-10 sm:w-16 bg-black" />
+          <div className="h-0.5 w-10 sm:w-16 bg-black" />
         </div>
 
         {/* 4 Cards Grid (Desktop 4 per row, Mobile 1 per row) */}
